@@ -2,8 +2,7 @@ import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { playSignalPing, playWhooshSound } from '../utils/audio';
-import heroSurveyor3 from '../assets/hero-surveyor3.jpg';
-import heroOpportunity from '../assets/hero-opportunity.jpg';
+import heroDeepSpace from '../assets/hero-deep-space.jpg';
 
 export const HomePage: React.FC = () => {
   const navigate = useNavigate();
@@ -15,7 +14,6 @@ export const HomePage: React.FC = () => {
       destination: 'Mars · Meridiani Planum',
       tag: 'Martian Surface Rover',
       fact: 'Designed for a 90-day mission, Opportunity operated for nearly 15 years and drove a marathon 45 km across Mars, uncovering ancient hematite blueberries and aqueous minerals.',
-      img: heroOpportunity,
       accent: '#FF8D7B',
       border: 'hover:border-[#FF8D7B]/70 hover:shadow-[0_0_25px_rgba(255,141,123,0.2)]',
     },
@@ -25,7 +23,6 @@ export const HomePage: React.FC = () => {
       destination: 'Interstellar Space (> 24B km)',
       tag: 'Interstellar Messenger',
       fact: 'Humanity’s most distant machine has departed the heliosphere and travels through pristine interstellar plasma, carrying the Golden Record toward the constellation Ophiuchus.',
-      img: null,
       accent: '#58D9FF',
       border: 'hover:border-[#58D9FF]/70 hover:shadow-[0_0_25px_rgba(88,217,255,0.2)]',
     },
@@ -35,7 +32,6 @@ export const HomePage: React.FC = () => {
       destination: 'The Moon · Sea of Tranquility',
       tag: 'Historic Lunar Landmark',
       fact: 'The golden descent stage of humanity’s first crewed landing remains standing in the tranquil lunar regolith, its immortal plaque reading: "We came in peace for all mankind."',
-      img: null,
       accent: '#C8D8EA',
       border: 'hover:border-[#C8D8EA]/70 hover:shadow-[0_0_25px_rgba(200,216,234,0.2)]',
     },
@@ -45,7 +41,6 @@ export const HomePage: React.FC = () => {
       destination: 'The Moon · Ocean of Storms',
       tag: 'Lunar Robotic Pioneer',
       fact: 'The only robotic craft ever visited by human beings on another celestial body: Apollo 12 astronauts Pete Conrad and Alan Bean landed within walking distance and retrieved its camera in 1969.',
-      img: heroSurveyor3,
       accent: '#FFC66D',
       border: 'hover:border-[#FFC66D]/70 hover:shadow-[0_0_25px_rgba(255,198,109,0.2)]',
     },
@@ -58,9 +53,9 @@ export const HomePage: React.FC = () => {
         {/* Archival Photography Foundation */}
         <div className="absolute inset-0 pointer-events-none -z-10 overflow-hidden bg-[#080B1D]">
           <img
-            src={heroSurveyor3}
-            alt="Apollo 12 astronaut Pete Conrad examining the Surveyor 3 robotic lander in Ocean of Storms on the Moon"
-            className="w-full h-full object-cover object-[center_35%] filter brightness-[0.70] contrast-[1.12]"
+            src={heroDeepSpace}
+            alt="Deep space cosmic starfield and nebula captured by the James Webb Space Telescope"
+            className="w-full h-full object-cover object-[center_35%] filter brightness-[0.75] contrast-[1.08]"
           />
           {/* Layered cinematic gradients */}
           <div className="absolute inset-0 bg-gradient-to-b from-[#080B1D]/80 via-[#080B1D]/45 to-[#080B1D]" />
