@@ -1,148 +1,200 @@
-# 🚀 SPACE GRAVEYARD — They Never Came Home
-### *An Interactive 3D Digital Space Exploration Museum*
+# 🚀 SPACE GRAVEYARD
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-space--graveyard--darkbeast999.vercel.app-58D9FF?style=for-the-badge&logo=vercel)](https://space-graveyard-darkbeast999.vercel.app)
-[![React](https://img.shields.io/badge/React%2018-TypeScript-111A35?style=for-the-badge&logo=react)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-WebGL%203D-FFC66D?style=for-the-badge&logo=three.js)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-SingleFile%20Bundle-64E5C0?style=for-the-badge&logo=vite)](https://vitejs.dev/)
+### They Never Came Home.
 
-An educational, gamified digital space museum for students, educators, and space enthusiasts documenting humanity's abandoned spacecraft, rovers, landers, and scientific hardware resting across the Solar System.
+**An Interactive 3D Digital Space Exploration Museum**
 
----
-
-## 🔗 Quick Links
-
-- **🌐 Live Museum Website:** [https://space-graveyard-darkbeast999.vercel.app](https://space-graveyard-darkbeast999.vercel.app)
-- **📦 GitHub Repository:** [https://github.com/DarkBeast999/SPACE-GRAVEYARD](https://github.com/DarkBeast999/SPACE-GRAVEYARD)
-- **💾 Offline Standalone Build:** [`SPACE_GRAVEYARD.html`](./SPACE_GRAVEYARD.html) *(100% self-contained single-file distribution)*
+<p align="center">
+  <a href="https://space-graveyard-seven.vercel.app/">
+    <img src="https://img.shields.io/badge/EXPLORE_LIVE_WEBSITE-Visit_SPACE_GRAVEYARD-C6A36B?style=for-the-badge" alt="Explore Live Website">
+  </a>
+  <a href="https://github.com/DarkBeast999/SPACE-GRAVEYARD">
+    <img src="https://img.shields.io/badge/GitHub-Repository-101A29?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
 
 ---
 
-## 🌟 Key Features
+## 🌌 About the Project
 
-### 1. 🌐 The 3D Universe (Flagship Experience)
-- **Interactive WebGL Solar System:** Built with Three.js, featuring authentic orbital mechanics, directional lighting, starry skybox, and smooth camera glide animations.
-- **Nine Dedicated Celestial Views:**
-  - **☀️ Solar System:** Complete macro view with planetary orbits and escape trajectory vectors.
-  - **🔴 Mars Globe:** Procedural iron-oxide surface terrain with 8 topographic landmarks (*Olympus Mons, Valles Marineris, Gale Crater, Jezero Crater, Hellas Planitia, Tharsis Montes, Gusev Crater, Meridiani Planum*) and 10 historical landing sites (*Opportunity, Spirit, Curiosity, Perseverance, Ingenuity, Viking 1 & 2, Pathfinder & Sojourner, Phoenix, InSight*).
-  - **🌕 Moon Globe:** High-fidelity lunar surface with maria, highlands, and 12 historical monuments (*Apollo 11 Eagle, Surveyor 3, Apollo 12, Apollo 14, Apollo 15, Apollo 16, Apollo 17, Lunokhod 1 & 2, Chang'e 3 & 4, Lunar Laser Retroreflectors*).
-  - **🪐 Saturn & Rings:** Procedural ring system with Cassini’s final atmospheric entry trajectory.
-  - **🌌 Deep Space & Heliosphere:** True-scale schematic modeling astronomical AU distances and galactic escape trajectories for humanity's interstellar messengers (*Voyager 1, Voyager 2, Pioneer 10, Pioneer 11, New Horizons*).
-  - **🪨 Mercury, 🟡 Venus, 🌍 Earth, 🪐 Jupiter:** Full planetary showcase with high-definition procedural textures.
-- **Astronomical Cartography Vector Symbols:** Original procedural monument glyphs categorizing rovers, stationary landers, orbiters/impactors, crewed modules, laser retroreflectors, and interstellar probes.
-- **Real-Time Targeting & Search:** Instant search filter across 36 landing sites and geological landmarks with raycasting hover highlights and flyout dossiers.
-- **Interactive OrbitControls:** Smooth drag-to-rotate, pinch/wheel zoom, and responsive touch controls.
+**What happens to the spacecraft that never return home?**
 
----
+Humanity's space exploration journey is filled with extraordinary achievements, but not every mission ends in success. Across the Solar System, abandoned spacecraft, silent rovers, forgotten landers, and interstellar probes remain as reminders of humanity's curiosity and ambition.
 
-### 2. 🏛️ The Permanent Collection (Explore)
-- **28 Curated Museum Exhibits:** Detailed profiles covering 12 lunar missions, 10 Martian explorers, and 6 deep-space/outer-planet pioneers.
-- **Natural Language Filtering:** Filter by destination (*The Moon, Mars, Saturn, Deep Space*) or operational status (*Still Operating, Resting on Surface, Travelling Deep Space*).
-- **Direct 3D Portal Deep-Links:** One-click navigation to locate any spacecraft directly on its 3D planetary globe or trajectory.
+**SPACE GRAVEYARD** is an interactive digital space museum dedicated to these forgotten explorers.
 
----
+The project aims to transform space exploration from a conventional reading experience into an engaging, visual, and interactive journey — particularly for children, students, and young learners.
 
-### 3. 📖 Story-First Explorer Profiles & Engineering Dossiers
-- **Curiosity-Driven Narratives:** Multi-chapter accounts answering: *What was this machine? What did it discover? How did its mission end? Where does it rest today?*
-- **Speed-of-Light Radio Delay Calculator ("Can You Reach It?"):** Models real-time radio signal propagation delays at $c \approx 299,792\text{ km/s}$ (e.g. $> 23\text{ hours}$ one-way for Voyager 1).
-- **Mission Engineering Dossier:** Deep technical drawer with launch mass, power source (solar vs. RTG), exact coordinates, scientific payloads, and peer-reviewed primary citations (NASA NSSDCA, NASA Horizons, NSSDC IDs).
-- **Collectible Ghost Mail Postcard Studio:** Write a personal tribute and render a collector-grade $1600 \times 1000$ PNG archival postcard with procedural mission badge, official coordinates, and commemorative museum postmarks.
+Inspired by a problem statement from the **NASA Space Apps Challenge**, the project explores how technology and interactive storytelling can make the lesser-known history of space exploration more accessible and interesting.
+
+## 🎯 The Vision
+
+Rather than building another conventional educational website, the vision was to create an experience where visitors can:
+
+- Explore a 3D representation of the Solar System.
+- Discover spacecraft and missions that have been abandoned or lost.
+- Understand the stories behind their journeys.
+- Explore the history of space exploration through an interactive timeline.
+- Learn through games, visual experiences, and educational content.
+
+**The idea is simple: every spacecraft has a story, and every story deserves to be remembered.**
 
 ---
 
-### 4. ⏳ The Cosmic Timeline (1957–Present)
-- **Chronological Exploration Journey:** Spanning four distinct historical eras:
-  - **1957–1969:** *Dawn of the Space Age & Lunar Race* (Sputnik, Apollo 11, Surveyor 3)
-  - **1970–1989:** *Planetary Voyagers & First Mars Stations* (Lunokhod, Viking 1 & 2, Voyager 1 & 2)
-  - **1990–2009:** *Rover Renaissance & Deep Space Scouts* (Mars Pathfinder, Spirit & Opportunity, Cassini)
-  - **2010–Present:** *Modern Astrobiology & Far-Side Exploration* (Curiosity, Perseverance, Chang'e 4, InSight)
-- **Fluid Keyboard & Screen Navigation:** Arrow-key shortcuts and responsive timeline cards with deep-links to mission files.
+## 🪐 Explore SPACE GRAVEYARD
+
+The experience is organized around several interconnected sections.
+
+### 1. The 3D Universe — Flagship Experience
+
+Explore the Solar System through an interactive 3D environment built with Three.js and WebGL.
+
+Features include:
+
+- Interactive planetary environments and celestial views.
+- Mars and Moon surface exploration.
+- Historical spacecraft landing locations and monuments.
+- Deep-space exploration featuring Voyager, Pioneer, and New Horizons.
+- Interactive spacecraft targeting and search.
+- Planetary navigation, camera controls, and mission information.
+
+### 2. The Permanent Collection — Explore
+
+Discover a collection of **28 curated mission exhibits**.
+
+Explore the stories of:
+
+- Lunar explorers and landers.
+- Mars rovers and stationary landers.
+- Deep-space and outer-planet pioneers.
+
+Each mission profile presents its history, discoveries, mission journey, and final destination.
+
+### 3. The Cosmic Timeline
+
+Travel through the history of space exploration, from the beginning of the Space Age to modern missions.
+
+The timeline covers four historical periods:
+
+- 1957–1969: Dawn of the Space Age and Lunar Race.
+- 1970–1989: Planetary Voyagers and Early Mars Exploration.
+- 1990–2009: Rover Renaissance and Deep-Space Exploration.
+- 2010–Present: Modern Exploration and Astrobiology.
+
+### 4. Space Play Hub — Interactive Games
+
+Learning doesn't have to be limited to reading.
+
+The Play Hub includes four interactive experiences:
+
+- **Space Quiz:** Test space knowledge through interactive trivia.
+- **Asteroid Defender:** A space-themed reaction game.
+- **Mission Repair:** An engineering-inspired spacecraft troubleshooting simulator.
+- **Lunar Lander:** A lunar descent and landing simulator.
+
+### 5. Space Knowledge Centre
+
+An educational section covering important concepts behind space exploration.
+
+Five core topics:
+
+- Spacecraft Engineering.
+- Worlds We Explore.
+- Science and Discoveries.
+- Famous Missions Explained.
+- Space Communication.
+
+The aim is to make complex space-related ideas approachable through structured explanations.
 
 ---
 
-### 5. 🎮 Space Play Hub (4 Interactive Games)
-- **🧠 Space Quiz:** Fast-paced multiple-choice space trivia challenge with immediate scientific explanations and score tracking.
-- **☄️ Asteroid Defender:** Reaction arcade game defending deep-space probes from dense asteroid belts.
-- **🛠️ Mission Repair:** Engineering diagnostic simulator solving real spacecraft anomalies (power bus troubleshooting, high-gain antenna alignment, solar panel dust clearance).
-- **🌕 Lunar Lander (Touchdown):** Precision Apollo-style descent simulator with realistic lunar gravity, thruster vectoring, fuel throttling, velocity telemetry, and touchdown criteria.
+## 🖼️ A Look Inside
 
----
+*Screenshots of the actual website will be added here.*
 
-### 6. 📚 Space Knowledge Centre (5 Core Educational Modules)
-- **🛠️ Spacecraft Engineering:** Photovoltaic solar panels vs. Plutonium-238 RTGs, thermal blankets, autonomous computing, and hydrazine thrusters.
-- **🪐 Worlds We Explore:** Lunar regolith and electrostatic levitation, Martian atmospheric pressure and global dust storms, deep-space cosmic radiation.
-- **🔬 Science & Discoveries:** Ancient aqueous minerals, hematite blueberries, subsurface water ice, and interstellar heliopause boundary crossings.
-- **🚀 Famous Missions Explained:** Apollo Program lunar architecture, the Voyager Grand Tour planetary alignment, and Mars rover exploration history.
-- **📡 Space Communication:** NASA Deep Space Network (Goldstone, Madrid, Canberra), speed-of-light delays, and extreme radio wave attenuation.
+| Homepage | 3D Universe |
+| --- | --- |
+| `![Homepage](docs/screenshots/homepage.png)` | `![3D Universe](docs/screenshots/universe.png)` |
 
----
+| Mission Exploration | Cosmic Timeline |
+| --- | --- |
+| `![Explore](docs/screenshots/explore.png)` | `![Timeline](docs/screenshots/timeline.png)` |
 
-### 7. 🔇 Global Master Audio Engine
-- **Procedural Web Audio API:** Zero external audio downloads. Real-time procedural carrier tones, frequency sweeps, thruster bursts, and ambient observatory hums.
-- **Strict Master Mute:** Centralized audio gating ensuring 100% absolute silence whenever sound is toggled off.
-
----
-
-## ⚡ Quick Start
-
-### Option A: Standalone Single-File (100% Offline)
-Open **`SPACE_GRAVEYARD.html`** in any modern web browser (Chrome, Edge, Firefox, Safari).
-- Self-contained single-file distribution (~9.08 MB).
-- Contains all HTML, CSS, JavaScript, Three.js 3D engine, custom fonts, textures, and assets inlined.
-- Zero internet connection or local server required.
-
-### Option B: Run Source with Node.js
-```bash
-# 1. Clone the repository
-git clone https://github.com/DarkBeast999/SPACE-GRAVEYARD.git
-cd SPACE-GRAVEYARD
-
-# 2. Install dependencies
-npm install
-
-# 3. Launch local development server
-npm run dev
-# Opens at http://localhost:5173
-
-# 4. Compile production build
-npm run build
-# Generates dist/index.html and single-file bundle
-```
-
-### Option C: Live Web Version
-Visit the production deployment on Vercel:
-👉 **[https://space-graveyard-darkbeast999.vercel.app](https://space-graveyard-darkbeast999.vercel.app)**
+| Space Play Hub | Knowledge Centre |
+| --- | --- |
+| `![Games](docs/screenshots/play.png)` | `![Knowledge Centre](docs/screenshots/knowledge.png)` |
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Layer | Technology |
-|---|---|
-| **3D Graphics Engine** | Three.js (WebGL, OrbitControls, Raycasting, Procedural Canvas 2D Textures) |
-| **UI Framework** | React 18 + TypeScript + Vite |
-| **Single-File Bundler** | `vite-plugin-singlefile` |
-| **Styling** | Tailwind CSS + Custom Editorial Typography |
-| **Motion & Animation** | Framer Motion + HTML5 Canvas 2D Context API |
-| **State Management** | Zustand (with LocalStorage persistence) |
-| **Routing** | React Router v6 (`HashRouter` for universal offline & server compatibility) |
-| **Audio Engine** | Web Audio API (Native browser synthesis with global master mute) |
-| **Data Sources** | NASA NSSDCA, NASA Horizons API, NASA JPL Solar System Dynamics, UNOOSA Space Objects Registry |
+The project uses a modern frontend technology stack to create its interactive experience.
+
+| Category | Technologies |
+| --- | --- |
+| Frontend Framework | React 18 |
+| Programming Language | TypeScript |
+| Build Tool | Vite |
+| 3D Graphics | Three.js, WebGL |
+| Styling | Tailwind CSS, Custom CSS |
+| Animation | Framer Motion |
+| State Management | Zustand |
+| Routing | React Router |
+| Audio | Web Audio API |
+| Production Build | vite-plugin-singlefile |
+| Deployment | Vercel |
+
+### Data Sources
+
+The project references established astronomical and space exploration resources, including:
+
+- NASA National Space Science Data Center (NSSDCA).
+- NASA JPL Horizons.
+- NASA Mars Exploration Program.
+- Lunar Reconnaissance Orbiter Camera (LROC).
+- United Nations Office for Outer Space Affairs (UNOOSA).
 
 ---
 
-## 📜 Primary Archival Citations & Data Sources
+## 💡 The Development Journey
 
-All mission coordinates, specifications, historical dates, and scientific payloads are cross-verified against primary astronomical records:
-- **NASA National Space Science Data Center (NSSDCA):** Master catalog of spacecraft identifiers, launch masses, and experiment registries.
-- **NASA JPL Horizons On-Line Ephemeris System:** Heliocentric AU coordinates, celestial declinations, and escape velocities.
-- **NASA Mars Exploration Program & Lunar Reconnaissance Orbiter Camera (LROC):** Surface landing coordinates and orbital imaging coordinates.
-- **United Nations Office for Outer Space Affairs (UNOOSA):** Official register of objects launched into outer space.
+SPACE GRAVEYARD started as an experiment driven by curiosity and enthusiasm for space exploration and technology.
+
+It is also my first website project. I began with no prior web development experience and used AI-assisted development tools, including **Antigravity and ChatGPT**, extensively throughout the implementation process.
+
+My involvement focused on shaping the concept, exploring possibilities, making design and feature decisions, experimenting with different experiences, and learning how the different parts of a modern web application come together.
+
+This project represents an opportunity to learn by building, experiment with emerging AI-assisted development workflows, and turn an idea into an interactive product.
+
+It is an ongoing learning journey, and there is always room to improve.
 
 ---
 
-## 📄 License
+## 🤝 Feedback and Contributions
 
-This project is open-source and available under the **MIT License**.
+SPACE GRAVEYARD is an evolving project, and feedback is welcome.
 
-*Dedicated to the robotic pioneers and human explorers whose monuments remain under alien skies.*
+If you explore the website, I'd appreciate your thoughts on:
+
+- Overall user experience and navigation.
+- The 3D Universe and interactive features.
+- Educational value for children and students.
+- Visual design and accessibility.
+- Features or improvements that could make the experience better.
+
+Suggestions, constructive criticism, and ideas are welcome.
+
+---
+
+## 📜 License
+
+This project is distributed under the MIT License. See the `LICENSE` file for details.
+
+---
+
+<p align="center">
+  <b>SPACE GRAVEYARD</b><br>
+  <em>They Never Came Home.</em><br><br>
+  Dedicated to the robotic pioneers and human explorers whose monuments remain under alien skies.<br><br>
+  <a href="https://space-graveyard-seven.vercel.app/">Explore the Universe →</a>
+</p>
