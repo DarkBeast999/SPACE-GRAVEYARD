@@ -1,7 +1,7 @@
 # 🚀 SPACE GRAVEYARD — They Never Came Home
 ### *An Interactive 3D Digital Space Exploration Museum*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-space--graveyard.vercel.app-58D9FF?style=for-the-badge&logo=vercel)](https://space-graveyard.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-space--graveyard--darkbeast999.vercel.app-58D9FF?style=for-the-badge&logo=vercel)](https://space-graveyard-darkbeast999.vercel.app)
 [![React](https://img.shields.io/badge/React%2018-TypeScript-111A35?style=for-the-badge&logo=react)](https://react.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL%203D-FFC66D?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-SingleFile%20Bundle-64E5C0?style=for-the-badge&logo=vite)](https://vitejs.dev/)
@@ -12,7 +12,7 @@ An educational, gamified digital space museum for students, educators, and space
 
 ## 🔗 Quick Links
 
-- **🌐 Live Museum Website:** [https://space-graveyard.vercel.app](https://space-graveyard.vercel.app)
+- **🌐 Live Museum Website:** [https://space-graveyard-darkbeast999.vercel.app](https://space-graveyard-darkbeast999.vercel.app)
 - **📦 GitHub Repository:** [https://github.com/DarkBeast999/SPACE-GRAVEYARD](https://github.com/DarkBeast999/SPACE-GRAVEYARD)
 - **💾 Offline Standalone Build:** [`SPACE_GRAVEYARD.html`](./SPACE_GRAVEYARD.html) *(100% self-contained single-file distribution)*
 
@@ -111,7 +111,7 @@ npm run build
 
 ### Option C: Live Web Version
 Visit the production deployment on Vercel:
-👉 **[https://space-graveyard.vercel.app](https://space-graveyard.vercel.app)**
+👉 **[https://space-graveyard-darkbeast999.vercel.app](https://space-graveyard-darkbeast999.vercel.app)**
 
 ---
 
