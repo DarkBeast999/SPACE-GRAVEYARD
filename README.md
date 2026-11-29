@@ -110,19 +110,21 @@ The aim is to make complex space-related ideas approachable through structured e
 
 ## 🖼️ A Look Inside
 
-*Screenshots of the actual website will be added here.*
+| Homepage Hero | 3D Universe (Solar System) |
+| :---: | :---: |
+| ![Homepage Hero](docs/screenshots/homepage.jpg) | ![3D Universe - Solar System](docs/screenshots/universe.jpg) |
 
-| Homepage | 3D Universe |
-| --- | --- |
-| `![Homepage](docs/screenshots/homepage.png)` | `![3D Universe](docs/screenshots/universe.png)` |
+| 3D Moon & Mission Directory | The Permanent Collection (Explore) |
+| :---: | :---: |
+| ![3D Moon](docs/screenshots/universe-moon.jpg) | ![Explore Collection](docs/screenshots/explore.jpg) |
 
-| Mission Exploration | Cosmic Timeline |
-| --- | --- |
-| `![Explore](docs/screenshots/explore.png)` | `![Timeline](docs/screenshots/timeline.png)` |
+| The Cosmic Timeline | Space Play Hub (Arcade) |
+| :---: | :---: |
+| ![Cosmic Timeline](docs/screenshots/timeline.jpg) | ![Space Play Hub](docs/screenshots/play.jpg) |
 
-| Space Play Hub | Knowledge Centre |
-| --- | --- |
-| `![Games](docs/screenshots/play.png)` | `![Knowledge Centre](docs/screenshots/knowledge.png)` |
+| Lunar Lander: Touchdown Simulation |
+| :---: |
+| ![Lunar Lander](docs/screenshots/lunar-lander.jpg) |
 
 ---
 
